@@ -1,0 +1,26 @@
+{
+  "languageserver": {
+    "java": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "/path/to/eclipse.jdt.ls/plugins/org.eclipse.equinox.launcher_*.jar",
+        "-configuration",
+        "/path/to/eclipse.jdt.ls/config_linux",
+        "-data",
+        "/path/to/workspace"
+      ],
+      "filetypes": ["java"],
+      "rootPatterns": ["pom.xml"]
+    },
+    "php": {
+      "command": "php-language-server.php",
+      "args": ["--stdio"],
+      "filetypes": ["php"],
+      "trace.server": "verbose",
+      "initializationOptions": {
+        "storagePath": "/tmp/php-language-server"
+      }
+  }
+}
+
